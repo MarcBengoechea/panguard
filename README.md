@@ -2,7 +2,7 @@
 
 Modular, mesh-networked monitoring stations for proactive wildfire prevention. This repository contains the MATLAB simulation developed for the **WFEO WED Hackathon 2026 (Challenge 3)**. It turns readings from a network of stations into a fire-risk map.
 
-![PanGuard fire-risk map](docs/img/risk_map.png)
+<img width="1483" height="975" alt="image" src="https://github.com/user-attachments/assets/c7bd27d1-25dd-46e8-ac1c-2215589a199a" />
 
 ## The idea
 
@@ -23,7 +23,7 @@ Most wildfire systems detect a fire once it has started. PanGuard detects the *c
 
 The output is one map per variable, the overall risk map, and a summary of the area at each risk level.
 
-![Station network](docs/img/mesh.png)
+<img width="1317" height="739" alt="image" src="https://github.com/user-attachments/assets/cee4a7b5-acf4-4cb4-9385-8625d1964c1f" />
 
 ## Results (synthetic data)
 
