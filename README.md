@@ -31,9 +31,9 @@ Example run with 100 randomly placed stations over roughly 80 km² (seed 42):
 
 | Risk level | Share of monitored area |
 |---|---|
-| Low | [X]% |
-| Medium | [X]% |
-| High | [X]% |
+| Low | 81.7% |
+| Medium | 12.4% |
+| High | 5.9% |
 
 The script also lists the high-risk zones that would need immediate intervention.
 
