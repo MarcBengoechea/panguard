@@ -1,6 +1,6 @@
 # PanGuard: your eyes in the wild
 
-Modular, mesh-networked monitoring stations for proactive wildfire prevention. This repository contains the MATLAB simulation developed for the **WFEO WED Hackathon 2026 (Challenge 3)**. It turns readings from a network of stations into a fire-risk map.
+Modular, mesh-networked monitoring stations for proactive wildfire prevention. This repository contains the MATLAB simulation developed for the **WFEO WED Hackathon 2026 (Challenge 3)**. It turns data from a network of stations into a fire-risk map.
 
 <img width="1483" height="975" alt="image" src="https://github.com/user-attachments/assets/c7bd27d1-25dd-46e8-ac1c-2215589a199a" />
 
@@ -10,10 +10,10 @@ Most wildfire systems detect a fire once it has started. PanGuard detects the *c
 
 ## How the simulation works
 
-1. **Mesh:** station positions are connected with a Delaunay triangulation. Each triangle is a local region of terrain.
-2. **Interpolation:** every variable is estimated at the centroid of each triangle from its three stations.
-3. **Variable levels:** each variable is classified as *no risk*, *caution* or *danger* (thresholds in `src/defaultConfig.m`).
-4. **Risk category:** each triangle gets a risk level from transparent rules, with no black-box probability:
+1. **Mesh:** Station positions are connected with a Delaunay triangulation. Each triangle is a local region of terrain.
+2. **Interpolation:** Every variable is estimated at the centroid of each triangle from its three stations.
+3. **Variable levels:** Each variable is classified as *no risk*, *caution* or *danger* (thresholds in `src/defaultConfig.m`).
+4. **Risk category:** Each triangle gets a risk level from transparent rules, with no black-box probability:
 
 | Risk | Rule |
 |---|---|
