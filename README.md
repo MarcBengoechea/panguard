@@ -27,12 +27,15 @@ The output is one map per variable, the overall risk map, and a summary of the a
 
 ## Results (synthetic data)
 
-Example run with 100 stations over roughly 80 km² (seed 42):
+Example run with 100 randomly placed stations over roughly 80 km² (seed 42):
 
-| Scenario | Low | Medium | High |
-|---|---|---|---|
-| Mild day | [X]% | [X]% | [X]% |
-| Extreme day (hot, dry, windy) | [X]% | [X]% | [X]% |
+| Risk level | Share of monitored area |
+|---|---|
+| Low | [X]% |
+| Medium | [X]% |
+| High | [X]% |
+
+The script also lists the high-risk zones that would need immediate intervention.
 
 ## Run it
 
